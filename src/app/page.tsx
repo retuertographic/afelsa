@@ -1,9 +1,34 @@
+import "@/components/sites/afelsa/afelsa.css";
+import { Header } from "@/components/sites/afelsa/Header";
+import { HeroSlider } from "@/components/sites/afelsa/HeroSlider";
+import { InstagramFeed } from "@/components/sites/afelsa/InstagramFeed";
+import { Projects } from "@/components/sites/afelsa/Projects";
+import {
+  Blog,
+  Categories,
+  DarkStatement,
+  Footer,
+  Gallery,
+  Intro,
+  Statement,
+} from "@/components/sites/afelsa/Sections";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
+    <div className="af-page">
+      <Header />
+      <main>
+        <HeroSlider />
+        <Intro />
+        <Categories />
+        <DarkStatement />
+        <Gallery />
+        <Statement />
+        <Projects />
+        <Blog />
+        <InstagramFeed />
+      </main>
+      <Footer />
+    </div>
   );
 }
