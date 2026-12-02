@@ -41,3 +41,37 @@ Header 61px with hamburger → stacked centred menu with inline PRODUCTOS submen
 - Horizontal overflow at desktop (page is 1480px wide at 1440 viewport) and mobile logo cut off at the left edge.
 - Footer email/phone links point to `mailto:contact@mysite.com` / `tel:123-456-7890` placeholders; clone uses the visible address and number.
 - Complianz cookie banner omitted (clone sets no cookies or trackers).
+
+## Inner pages (second pass)
+
+### Route map
+| Source URL | Local route | Notes |
+|---|---|---|
+| `/<categoria>/` (9) | `src/app/[slug]/page.tsx` | Filterable gallery (Premium Addons) + heading/text |
+| `/producto/<slug>/` (70) | `src/app/producto/[slug]/page.tsx` | Fixed hero, text, heading bar, 2-col gallery with lightbox |
+| `/sobre-afelsa/` | `src/app/sobre-afelsa/page.tsx` | Merienda heading, two text blocks, divider |
+| `/contacto/` | `src/app/contacto/page.tsx` | Banner, 4 store columns, WPForms look-alike |
+| `/presupuesto/` | `src/app/presupuesto/page.tsx` | Banner, WPForms look-alike |
+| `/aviso-legal/`, `/politica-privacidad/`, `/politica-de-cookies/` | `src/app/[slug]/page.tsx` | Hello theme typography |
+| 4 blog posts | `src/app/[slug]/page.tsx` | Content only (Hello theme) |
+
+`trailingSlash: true` is set so every URL matches the WordPress source.
+
+### Content pipeline
+1. Extraction dumps (Playwright + `wp-json` Store/REST APIs) → `scripts/build-afelsa-content.py docs/research/afelsa/extraction`
+   writes `src/components/sites/afelsa/content/*.json` and `scripts/afelsa-images.txt`.
+2. `python3 scripts/download-afelsa-images.py` downloads the 796 images into `public/sites/afelsa/up/`
+   as WebP (max 1600px wide, q72), mirroring the `wp-content/uploads` paths (~56 MB).
+
+### Measured specs (1440 / 390)
+- Inner header: white, 92px (57px mobile), colour logo 180px (140px), nav #000, dropdown white with #7a7a7a links.
+- Category: black section `30px 15px 40px`; items 50% / 100%, 520px tall with 10px padding; caption Heebo 80px/120px (28.8px mobile); hover scale 1.1 + rgba(0,0,0,.35).
+- Product: hero min-height 287, padding-top 80, centred, overlay rgb(12,12,12)/.55; title Roboto 64/96 (20px, 8.5px tracking on mobile); text block 65px padding; heading bar #1b1b1b 92px; gallery #1f1f1f, 3:2 tiles, 6px gap (10px ≤1024px).
+- Forms: system font, inputs 42px, 1px #666 border, radius 3; submit outlined #c36.
+- The source footer element is 90px tall (30px blank + 60px bar); the clone uses a 30px top margin.
+
+### Deliberate deviations
+- Forms have no backend in this static clone: after client-side validation they open the visitor's mail app addressed to contacto@afelsa.es.
+- Blog-post comment forms ("Deja una respuesta") and the cookie banner are omitted.
+- WooCommerce cart/shop is not cloned (the source does not expose it in navigation).
+- Images are re-encoded to WebP ≤1600px to keep the repository size reasonable.

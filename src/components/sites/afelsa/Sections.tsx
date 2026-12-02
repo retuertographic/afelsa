@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Fragment } from "react";
-import { LOGO, SOURCE, gallery, legalLinks, posts, products } from "./data";
+import { LOGO, gallery, legalLinks, posts, products } from "./data";
 import { ExternalLink } from "./icons";
 
 function Lines({ lines }: { lines: string[] }) {
@@ -29,7 +29,7 @@ export function Intro() {
         />
       </div>
       <div className="af-intro__cta">
-        <a className="af-button" href={`${SOURCE}/presupuesto/`}>
+        <a className="af-button" href={`/presupuesto/`}>
           <ExternalLink className="af-button__icon" />
           <span>Pedir presupuesto</span>
         </a>

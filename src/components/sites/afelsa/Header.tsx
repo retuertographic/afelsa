@@ -2,18 +2,25 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { LOGO, SOURCE, navLinks, products, social } from "./data";
+import { LOGO, navLinks, products, social } from "./data";
 import { CaretDown, CaretUp, Close, FacebookF, Instagram, MenuBar } from "./icons";
 
-export function Header() {
+const LOGO_COLOR = "/sites/afelsa/up/2025/07/logo-afelsa.webp";
+
+type HeaderProps = {
+  /** "overlay" sits over the homepage hero (white text); "solid" is the inner-page bar (dark text). */
+  variant?: "overlay" | "solid";
+};
+
+export function Header({ variant = "overlay" }: HeaderProps) {
   const [productsOpen, setProductsOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileProducts, setMobileProducts] = useState(false);
 
   return (
-    <header className="af-header">
-      <a href={`${SOURCE}/`} className="af-header__logo" aria-label="Afelsa – inicio">
-        <Image src={LOGO} alt="Afelsa baños y cocinas" width={300} height={103} priority />
+    <header className={`af-header${variant === "solid" ? " af-header--solid" : ""}`}>
+      <a href={`/`} className="af-header__logo" aria-label="Afelsa – inicio">
+        <Image src={variant === "solid" ? LOGO_COLOR : LOGO} alt="Afelsa baños y cocinas" width={300} height={103} priority />
       </a>
 
       {/* Desktop mega menu */}

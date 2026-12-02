@@ -1,0 +1,820 @@
+{
+ "griferia": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Cala",
+    "filter": ".cala"
+   },
+   {
+    "label": "L20",
+    "filter": ".l20"
+   },
+   {
+    "label": "Naia",
+    "filter": ".naia"
+   },
+   {
+    "label": "Ona",
+    "filter": ".ona"
+   },
+   {
+    "label": "Targa",
+    "filter": ".targa"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/AP_Cala_Roca_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Cala",
+    "category": "Cala",
+    "link": "https://afelsa.es/producto/coleccion-cala/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/004_06728_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Naia",
+    "category": "Naia",
+    "link": "https://afelsa.es/producto/coleccion-naia/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/004_12244_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "L20",
+    "category": "L20",
+    "link": "https://afelsa.es/producto/coleccion-l20"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Ona_Roca_A5A3A9EC00_A327682000_DSF0254_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Ona",
+    "category": "Ona",
+    "link": "https://afelsa.es/producto/coleccion-ona/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/ROCA_TARGA_A5A325FC00_FUJIFILM-3159_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Targa",
+    "category": "Targa",
+    "link": "https://afelsa.es/producto/coleccion-targa/"
+   }
+  ],
+  "domItems": [
+   "cala",
+   "naia",
+   "l20",
+   "ona",
+   "targa"
+  ],
+  "heading": "Grifería",
+  "text": "<p style=\"text-align: center;\">En <strong>AFELSA</strong> encontrará la mejor selección de <strong>grifería Roca</strong>, reconocida por su diseño, innovación y calidad. Disponemos de colecciones para baño y cocina en una amplia variedad de estilos y acabados, siempre fabricados con materiales de primera. La <strong>grifería Roca</strong> garantiza durabilidad, resistencia y un brillo impecable con el paso del tiempo. Con <strong>AFELSA</strong>, equipe su hogar con soluciones elegantes, funcionales y de confianza.</p>",
+  "title": "Grifería – Afelsa"
+ },
+ "platos-de-ducha": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Terran",
+    "filter": ".terran"
+   },
+   {
+    "label": "Pyros",
+    "filter": ".pyros"
+   },
+   {
+    "label": "Cratos",
+    "filter": ".cratos"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/ROCA_APA014B038401650_ROCA_DUTXA-5-OK_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Terran",
+    "category": "Terran",
+    "link": "https://afelsa.es/producto/coleccion-terran/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Pyros-004_13869_02_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Pyros",
+    "category": "Pyros",
+    "link": "https://afelsa.es/producto/coleccion-pyros/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Cratos_004_10250_01_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Cratos",
+    "category": "Cratos",
+    "link": "https://afelsa.es/producto/coleccion-cratos/"
+   }
+  ],
+  "domItems": [
+   "terran",
+   "pyros",
+   "cratos"
+  ],
+  "heading": "Platos de ducha",
+  "text": "<p style=\"text-align: center;\">En <strong data-start=\"139\" data-end=\"149\">AFELSA</strong> encontrará la mejor selección de <strong data-start=\"183\" data-end=\"207\">platos de ducha Roca</strong>, diseñados con materiales de máxima calidad para ofrecer estética, seguridad y durabilidad. Disponemos de modelos en distintas formas, tamaños y acabados, adaptados a todo tipo de baños. Los <strong data-start=\"399\" data-end=\"423\">platos de ducha Roca</strong> garantizan resistencia, fácil limpieza y un diseño moderno que aporta confort y estilo. Con <strong data-start=\"516\" data-end=\"526\">AFELSA</strong>, transforme su baño con soluciones funcionales, elegantes y de confianza.</p>",
+  "title": "Platos de ducha – Afelsa"
+ },
+ "ceramica-pavimentos-revestimientos": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Cemento",
+    "filter": ".cemento"
+   },
+   {
+    "label": "Madera",
+    "filter": ".madera"
+   },
+   {
+    "label": "Mármol",
+    "filter": ".mármol"
+   },
+   {
+    "label": "Metal",
+    "filter": ".metal"
+   },
+   {
+    "label": "Piedra",
+    "filter": ".piedra"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB989BI8916_988_AMB_HERVAS_120X280_120x280_BOHARS_SAND_25X150_SZ5-scaled.jpg",
+    "name": "Bohars",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-bohars/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2823BI9114_101_AMB_BREST_TAN_25X150_ROADSTONE_SILVER_90X90_SZ5-scaled.jpg",
+    "name": "Brest",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-brest/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2887BI8762_277_AMB_CASTROVILLARI_PEARL_20MM_IMD.jpg",
+    "name": "Castrovillari",
+    "category": "Cemento",
+    "link": "https://afelsa.es/producto/coleccion-castrovillari/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/01_CLASH-HONEY-30x90cm-scaled.jpg",
+    "name": "Clash",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-clash/ "
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/04_CONCRETE-GREY-60x120cm-scaled.jpg",
+    "name": "Concrete",
+    "category": "Cemento",
+    "link": "https://afelsa.es/producto/coleccion-concrete/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/03_CORE_Amb_03-scaled.jpg",
+    "name": "Core",
+    "category": "Cemento",
+    "link": "https://afelsa.es/producto/coleccion-core/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB670BI8753_242_AMB_COSMOPOLITA_SILVER_90X90_IMD.jpg",
+    "name": "Cosmopolita",
+    "category": "Cemento",
+    "link": "https://afelsa.es/producto/coleccion-cosmopolita/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2808BI1862_71_AMB_DOZZA_75X150_IMD.jpg",
+    "name": "Dozza",
+    "category": "Mármol",
+    "link": "https://afelsa.es/producto/coleccion-dozza/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2793BI1832_40_AMB_EMPORIO_CALACATTA_60X120_P_IMD.jpg",
+    "name": "Emporio",
+    "category": "Mármol",
+    "link": "https://afelsa.es/producto/coleccion-emporio/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2780BI1186_12_AMB_FIDENZA_SILVER_60X120_FIDENZA_GRAY_60X120_HELIX_FIDENZA_SILVER_SZ5-scaled.jpg",
+    "name": "Fidenza",
+    "category": "Piedra",
+    "link": "https://afelsa.es/producto/coleccion-fidenza/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB373BI8772_442_AMB_INTEGRA_PEARL_60X120_120X120_SZ5-scaled.jpg",
+    "name": "Integra",
+    "category": "Piedra",
+    "link": "https://afelsa.es/producto/coleccion-integra/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/QYMH317BI7195_IRON_1_G_AMBIENTE_IRON_SALON_PEARL_ANTRACITE_SZ8.jpg",
+    "name": "Iron",
+    "category": "Metal",
+    "link": "https://afelsa.es/producto/coleccion-iron/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/QYMH979BI10452_KLIFF_09_AMBIENTE_KLIFF_SAND_30X90_SECTION_KLIFF_SAND_30X90_PAV_KLIFF_SZ8.jpg",
+    "name": "Kliff",
+    "category": "Piedra",
+    "link": "https://afelsa.es/producto/coleccion-kliff/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB3354BI59492_1244_AMB_MACAEL_WHITE_120X120_MACAEL_WHITE_30X60_MOSAICO_MACAEL_WHIT_IMD.jpg",
+    "name": "Macael",
+    "category": "Mármol",
+    "link": "https://afelsa.es/producto/coleccion-macael/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/QYMH398BI7264_METAL_5_G_AMBIENTE_METAL_SILVER_30X60_PAV_METAL_SILVER_60X60_COCINA_SZ8.jpg",
+    "name": "Metal - CIFRE",
+    "category": "Metal",
+    "link": "https://afelsa.es/producto/coleccion-metal-cifre/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB246BI22221_288_AMB_BELCASTEL_SILVER_90X180_METAL_STEEL_60X120_QUABBELLA_WHITE_30_IMD.jpg",
+    "name": "Metal - TAU",
+    "category": "Metal",
+    "link": "https://afelsa.es/producto/coleccion-metal-tau/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/QYMH482BI7330_NEXUS_10_G_AMBIENTE_NEXUS_DECOR_BANO_30X60_SZ8.jpg",
+    "name": "Nexus",
+    "category": "Cemento",
+    "link": "https://afelsa.es/producto/coleccion-nexus/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2894BI10252_302_AMB_MARQUINA_120X240_ORIGIN_TAN_22_5X180_SZ5-scaled.jpg",
+    "name": "Origin",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-origin/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/07/01_STORM-GREY-40x120cm-scaled.jpg",
+    "name": "Storm",
+    "category": "Piedra",
+    "link": " https://afelsa.es/producto/coleccion-storm/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/EEYB2853BI9126_202_AMB_VARENNA_30X90_VARENNA_120X120_IMD.jpg",
+    "name": "Varenna",
+    "category": "Mármol",
+    "link": "https://afelsa.es/producto/coleccion-varenna/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/07/QYMH1034BI23269_VERMONT_07_AMBIENTE_VERMONT_OAK_30X120_DORMITORIO_GALANA_30X90_SZ8.jpg",
+    "name": "Vermont",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-vermont/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/QYMH1637BI22719_DIAMOND_24_AMBIENTE_DIAMOND_GOLD_MATE_120x260_PAV_YUKON_HONEY_20x120_SZ8.jpg",
+    "name": "Yukon",
+    "category": "Madera",
+    "link": "https://afelsa.es/producto/coleccion-yukon/"
+   }
+  ],
+  "domItems": [
+   "madera",
+   "madera",
+   "cemento",
+   "madera",
+   "cemento",
+   "cemento",
+   "cemento",
+   "mármol",
+   "mármol",
+   "piedra",
+   "piedra",
+   "metal",
+   "piedra",
+   "mármol",
+   "metal",
+   "metal",
+   "cemento",
+   "madera",
+   "piedra",
+   "mármol",
+   "madera",
+   "madera"
+  ],
+  "heading": "Pavimentos",
+  "text": "<p style=\"text-align: center;\">El <strong>pavimento y revestimiento porcelánico</strong> destaca por su alta resistencia, durabilidad, fácil mantenimiento y versatilidad estética, lo que lo convierte en la opción ideal tanto para espacios interiores como exteriores, ofreciendo un equilibrio perfecto entre funcionalidad, diseño y calidad a largo plazo. En <strong>AFELSA</strong>, contamos con una cuidada selección de <strong>porcelánicos</strong> que se adaptan a todo tipo de necesidades, con una amplia variedad de formatos, colores y acabados</p>",
+  "title": "Cerámica / Pavimentos y Revestimientos – Afelsa"
+ },
+ "sanitarios": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "ACCESS",
+    "filter": ".access"
+   },
+   {
+    "label": "BEYOND",
+    "filter": ".beyond"
+   },
+   {
+    "label": "CARMEN",
+    "filter": ".carmen"
+   },
+   {
+    "label": "DAMA",
+    "filter": ".dama"
+   },
+   {
+    "label": "DEBBA",
+    "filter": ".debba"
+   },
+   {
+    "label": "INSPIRA",
+    "filter": ".inspira"
+   },
+   {
+    "label": "MERIDIAN",
+    "filter": ".meridian"
+   },
+   {
+    "label": "ONA",
+    "filter": ".ona"
+   },
+   {
+    "label": "THE GAP",
+    "filter": ".the-gap"
+   },
+   {
+    "label": "TURA",
+    "filter": ".tura"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/ACCESS-2-scaled.jpg",
+    "name": "ACCESS",
+    "category": "ACCESS",
+    "link": "https://afelsa.es/producto/access/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/BEYOND-12-scaled.jpg",
+    "name": "BEYOND",
+    "category": "BEYOND",
+    "link": "https://afelsa.es/producto/beyond/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/CARMEN-4-scaled.jpg",
+    "name": "CARMEN",
+    "category": "CARMEN",
+    "link": "https://afelsa.es/producto/carmen/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/DAMA-2-scaled.jpg",
+    "name": "DAMA",
+    "category": "DAMA",
+    "link": "https://afelsa.es/producto/dama/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/004_09251_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "DEBBA Round",
+    "category": "DEBBA",
+    "link": "https://afelsa.es/producto/debba-round/eview=true"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Debba-3_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "DEBBA Square",
+    "category": "DEBBA ",
+    "link": "https://afelsa.es/producto/debba-square/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/GAP-ROUND-6-scaled.jpg",
+    "name": "THE GAP Round",
+    "category": "THE GAP",
+    "link": "https://afelsa.es/producto/gap-round/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/GAP-SQUARE-4-scaled.jpg",
+    "name": "THE GAP Square",
+    "category": "THE GAP",
+    "link": "https://afelsa.es/producto/gap-square/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/INSPIRA-2-scaled.jpg",
+    "name": "INSPIRA",
+    "category": "INSPIRA",
+    "link": "https://afelsa.es/producto/inspira/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/MERIDIAN-19-scaled.jpg",
+    "name": "MERIDIAN",
+    "category": "MERIDIAN",
+    "link": "https://afelsa.es/producto/meridian/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/ONA-8-scaled.jpg",
+    "name": "ONA",
+    "category": "ONA",
+    "link": "https://afelsa.es/producto/ona/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/TURA-4.jpg",
+    "name": "TURA",
+    "category": "TURA",
+    "link": "https://afelsa.es/producto/tura/"
+   }
+  ],
+  "domItems": [
+   "access",
+   "beyond",
+   "carmen",
+   "dama",
+   "debba",
+   "debba",
+   "the-gap",
+   "the-gap",
+   "inspira",
+   "meridian",
+   "ona",
+   "tura"
+  ],
+  "heading": "Baños",
+  "text": "<p>En <strong>AFELSA</strong> encontrarás todas las colecciones de sanitarios <strong>ROCA</strong>, una marca referente en diseño, calidad y durabilidad. Te ofrecemos asesoramiento para que elijas la opción que mejor encaje con tu estilo y las necesidades de tu espacio, con soluciones que combinan funcionalidad y estética para proyectos exigentes.</p>",
+  "title": "Sanitarios – Afelsa"
+ },
+ "muebles-de-bano": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Ona",
+    "filter": ".ona"
+   },
+   {
+    "label": "Tenue",
+    "filter": ".tenue"
+   },
+   {
+    "label": "Horizon",
+    "filter": ".horizon"
+   },
+   {
+    "label": "Optica",
+    "filter": ".optica"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Ona_Roca_A851719511_A5A3A9ENB0_A817672C60_A812117000_Ri_S2.2_1725-_DSF8224_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-1-scaled.jpg",
+    "name": "Ona",
+    "category": "Ona",
+    "link": "https://afelsa.es/producto/coleccion-ona-mueble/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/ROCA_TENUE_A851938531_A5A3A9ECN0_A812401000_A817037CN0_-A817031CN0_25180.tif_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Tenue",
+    "category": "Tenue",
+    "link": "https://afelsa.es/producto/coleccion-tenue/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/ROCA_HORIZON_A851951553_A32727908B_A812401000_A5A3A9ECN0_A817031CN0_-FRONTAL_PICADA_NEGRE_TVM_01_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Horizon",
+    "category": "Horizon",
+    "link": "https://afelsa.es/producto/coleccion-horizon/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/ROCA_OPTICA_A857840551_A5A346ENB0_A327C1000_A817589C40_A817609C40_acoplada_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Optica",
+    "category": "Optica",
+    "link": "https://afelsa.es/producto/coleccion-optica/"
+   }
+  ],
+  "domItems": [
+   "ona",
+   "tenue",
+   "horizon",
+   "optica"
+  ],
+  "heading": "Muebles de baño",
+  "text": "<p style=\"text-align: center;\">En <strong data-start=\"155\" data-end=\"165\">AFELSA</strong> encontrará la mejor selección de <strong data-start=\"199\" data-end=\"223\">muebles de baño Roca</strong>, diseñados para aportar estilo, funcionalidad y resistencia a su hogar. Con una amplia variedad de modelos, acabados y tamaños, los <strong data-start=\"356\" data-end=\"372\">muebles Roca</strong> se adaptan a cualquier espacio, ofreciendo soluciones prácticas y modernas. Fabricados con materiales de alta calidad, garantizan durabilidad, fácil limpieza y un diseño elegante. Con <strong data-start=\"557\" data-end=\"567\">AFELSA</strong>, transforme su baño en un espacio único, cómodo y sofisticado.</p>",
+  "title": "Muebles de Baño – Afelsa"
+ },
+ "mamparas-roca": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Naray",
+    "filter": ".naray"
+   },
+   {
+    "label": "Brisa",
+    "filter": ".brisa"
+   },
+   {
+    "label": "Line",
+    "filter": ".line"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Roca_re_naray_AM2826407D0012NMN_AM2843207D0012NMN_l2_e_lf_1600_800_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.jpg",
+    "name": "Naray",
+    "category": "Naray",
+    "link": "https://afelsa.es/producto/modelo-naray/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Roca_Brisa_AP90157832001650_AM34314012M_AM37308012M_A5A216EC00_A5B1D03C00_A817570C00_A816731001_13_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Brisa",
+    "category": "Brisa",
+    "link": "https://afelsa.es/producto/modelo-brisa/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Roca_Line_Roca_Line_AP9015782BC01640_A5B2250NB0_A5A066ENB0_A5B1B03NB0_DSF0517_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.jpg",
+    "name": "Line",
+    "category": "Line",
+    "link": "https://afelsa.es/producto/modelo-line/"
+   }
+  ],
+  "domItems": [
+   "naray",
+   "brisa",
+   "line"
+  ],
+  "heading": "Mamparas",
+  "text": "<p style=\"text-align: center;\">En <strong data-start=\"164\" data-end=\"174\">AFELSA</strong> encontrará la mejor selección de <strong data-start=\"208\" data-end=\"233\">mamparas de baño Roca</strong>, diseñadas para combinar estilo, funcionalidad y durabilidad. Con una amplia variedad de modelos, formatos y acabados, las <strong data-start=\"357\" data-end=\"374\">mamparas Roca</strong> se adaptan a cualquier espacio de ducha, garantizando seguridad, fácil limpieza y un diseño moderno. Transforme su baño con soluciones elegantes y resistentes, pensadas para ofrecer confort y estilo con la calidad que distingue a <strong data-start=\"605\" data-end=\"613\">Roca</strong> y la confianza de <strong data-start=\"632\" data-end=\"642\">AFELSA</strong>.</p>",
+  "title": "Mamparas ROCA – Afelsa"
+ },
+ "mamparas-duscholux": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "D2 Gravity",
+    "filter": ".d2-gravity"
+   },
+   {
+    "label": "D4 Pulsar",
+    "filter": ".d4-pulsar"
+   },
+   {
+    "label": "D5 Custom",
+    "filter": ".d5-custom"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/D2_GRAVITY_2F2P_FD_NEGRO.jpg",
+    "name": "D2 Gravity",
+    "category": "D2 Gravity",
+    "link": "https://afelsa.es/producto/modelo-d2-gravity/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/POD-2000.jpg",
+    "name": "D4 Pulsar",
+    "category": "D4 Pulsar",
+    "link": "https://afelsa.es/producto/modelo-d4-pulsar/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/UAL-2000.jpg",
+    "name": "D5 Custom",
+    "category": "D5 Custom",
+    "link": "https://afelsa.es/producto/modelo-d5-custom/"
+   }
+  ],
+  "domItems": [
+   "d2-gravity",
+   "d4-pulsar",
+   "d5-custom"
+  ],
+  "heading": "Mamparas",
+  "text": "<p>En <strong data-start=\"165\" data-end=\"175\">AFELSA</strong> le ofrecemos la mejor selección de <strong data-start=\"211\" data-end=\"241\">mamparas de baño Duscholux</strong>, una marca referente en diseño, innovación y calidad. Con más de 50 años de experiencia, <strong data-start=\"331\" data-end=\"344\">Duscholux</strong> destaca por ofrecer soluciones personalizadas que combinan estética moderna, funcionalidad y máxima resistencia. Sus mamparas se adaptan a cualquier espacio, aportando seguridad, confort y un estilo elegante. En <strong data-start=\"557\" data-end=\"567\">AFELSA</strong> ponemos a su alcance mamparas duraderas y exclusivas, pensadas para transformar su ducha en una experiencia única.</p>",
+  "title": "Mamparas DUSCHOLUX – Afelsa"
+ },
+ "cocinas-delta": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Clásica Vintage",
+    "filter": ".clásica-vintage"
+   },
+   {
+    "label": "Cocina de lujo",
+    "filter": ".cocina-de-lujo"
+   },
+   {
+    "label": "Equilibrio Contemporáneo",
+    "filter": ".equilibrio-contemporáneo"
+   },
+   {
+    "label": "Adaptada a tu estilo",
+    "filter": ".adaptada-a-tu-estilo"
+   },
+   {
+    "label": "Funcionalidad y armonía visual",
+    "filter": ".funcionalidad-y-armonía-visual"
+   },
+   {
+    "label": "Diseño con Fuerza Propia",
+    "filter": ".diseño-con-fuerza-propia"
+   },
+   {
+    "label": "Espacios conectados",
+    "filter": ".espacios-conectados"
+   },
+   {
+    "label": "Cocina Kala",
+    "filter": ".cocina-kala"
+   },
+   {
+    "label": "Cocina Dakota",
+    "filter": ".cocina-dakota"
+   },
+   {
+    "label": "Cocina Ártica",
+    "filter": ".cocina-ártica"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Adaptada-a-tu-estilo-10.png",
+    "name": "Adaptada a tu estilo",
+    "category": "Adaptada a tu estilo",
+    "link": "https://afelsa.es/producto/adaptada-a-tu-estilo/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Naturalmente-acogedora1.png",
+    "name": "Clásica Vintage",
+    "category": "Clásica Vintage",
+    "link": "https://afelsa.es/producto/clasica-vintage/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Cocina-Artica.png",
+    "name": "Cocina Ártica",
+    "category": "Cocina Ártica",
+    "link": "https://afelsa.es/producto/cocina-artica/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Cocina-Kala.png",
+    "name": "Cocina Kala",
+    "category": "Cocina Kala",
+    "link": "https://afelsa.es/producto/cocina-kala/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Elegancia-que-revela-caracter-2.png",
+    "name": "Cocina de lujo",
+    "category": "Cocina de lujo",
+    "link": "https://afelsa.es/producto/cocina-lujo/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Cocina-Dakota.png",
+    "name": "Cocina Dakota",
+    "category": "Cocina Dakota",
+    "link": "https://afelsa.es/producto/cocina-dakota/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Diseno-con-fuerza-propia.png",
+    "name": "Diseño con Fuerza Propia",
+    "category": "Diseño con Fuerza Propia",
+    "link": "https://afelsa.es/producto/fuerza-propia/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Equilibrio-Contemporaneo-10.png",
+    "name": "Equilibrio Contemporáneo",
+    "category": "Equilibrio Contemporáneo",
+    "link": "https://afelsa.es/producto/equilibrio-contemporaneo/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/Espacios-conectados.png",
+    "name": "Espacios conectados",
+    "category": "Espacios conectados",
+    "link": "https://afelsa.es/producto/espacios-conectados/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/09/2025-09-05_12h46_18.png",
+    "name": "Funcionalidad y armonía visual",
+    "category": "Funcionalidad y armonía visual",
+    "link": "https://afelsa.es/producto/funcionalidad-armonia-visual/"
+   }
+  ],
+  "domItems": [
+   "adaptada-a-tu-estilo",
+   "clásica-vintage",
+   "cocina-ártica",
+   "cocina-kala",
+   "cocina-de-lujo",
+   "cocina-dakota",
+   "diseño-con-fuerza-propia",
+   "equilibrio-contemporáneo",
+   "espacios-conectados",
+   "funcionalidad-y-armonía-visual"
+  ],
+  "heading": "Cocinas Delta",
+  "text": "<p data-start=\"230\" data-end=\"570\">En <strong data-start=\"251\" data-end=\"261\">AFELSA</strong> ponemos a su alcance la exclusiva gama de <strong data-start=\"304\" data-end=\"321\">cocinas DELTA</strong>, diseñadas para transformar el hogar en un espacio donde estilo, calidad y funcionalidad se unen. Con más de 40 años de experiencia, <strong data-start=\"455\" data-end=\"464\">DELTA</strong> ofrece cocinas modernas y elegantes, creadas con materiales resistentes y procesos de fabricación de última generación. Cada proyecto se adapta a las necesidades de cada cliente, con soluciones que optimizan cada rincón y detalles que marcan la diferencia. En <strong data-start=\"725\" data-end=\"735\">AFELSA</strong>, distribuidor oficial de <strong data-start=\"761\" data-end=\"778\">cocinas DELTA</strong>, encontrará propuestas que combinan innovación, diseño y durabilidad, garantizando un espacio único, cómodo y personalizado para disfrutar cada día en su hogar.</p>",
+  "title": "Cocinas DELTA – Afelsa"
+ },
+ "cocinas-roca": {
+  "filters": [
+   {
+    "label": "Todos",
+    "filter": "*"
+   },
+   {
+    "label": "Blanco Esencial",
+    "filter": ".blanco-esencial"
+   },
+   {
+    "label": "Nórdica Actual",
+    "filter": ".nórdica-actual"
+   },
+   {
+    "label": "Cromática Mediteráneo",
+    "filter": ".cromática-mediteráneo"
+   },
+   {
+    "label": "Cosmopolita",
+    "filter": ".cosmopolita"
+   },
+   {
+    "label": "Nuevo Clásico",
+    "filter": ".nuevo-clásico"
+   },
+   {
+    "label": "Texturas Naturales",
+    "filter": ".texturas-naturales"
+   },
+   {
+    "label": "Sobriedad Atrevida",
+    "filter": ".sobriedad-atrevida"
+   }
+  ],
+  "items": [
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Blanco_esencial_2_Roca_CocinasB-1.jpg",
+    "name": "Blanco Esencial",
+    "category": "Blanco Esencial",
+    "link": "https://afelsa.es/producto/blanco-esencial/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/nordica_actual_cocinas_1.jpeg",
+    "name": "Nórdica Actual",
+    "category": "Nórdica Actual",
+    "link": "https://afelsa.es/producto/nordica-actual/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/cromatica_mediterranea_cocinas_1.jpeg",
+    "name": "Cromática Mediterráneo",
+    "category": "Cromática Mediterráneo",
+    "link": "https://afelsa.es/producto/cromatica-mediterranea/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/Cosmopolita_Roca_Cocinas_1_basicDistTop-1110.jpg",
+    "name": "Cosmopolita",
+    "category": "Cosmopolita",
+    "link": "https://afelsa.es/producto/cosmopolita/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/nuevo_clasico_cocinas_2.jpeg",
+    "name": "Nuevo Clásico",
+    "category": "Nuevo Clásico",
+    "link": "https://afelsa.es/producto/nuevo-clasico/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/texturas_naturales_cocinas_3.jpeg",
+    "name": "Texturas Naturales",
+    "category": "Texturas Naturales",
+    "link": "https://afelsa.es/producto/texturas-naturales/"
+   },
+   {
+    "image": "https://afelsa.es/wp-content/uploads/2025/08/sobriedad_atrevida_cocinas_1.jpeg",
+    "name": "Sobriedad Atrevida",
+    "category": "Sobriedad Atrevida",
+    "link": "https://afelsa.es/producto/sobriedad-atrevida/"
+   }
+  ],
+  "domItems": [
+   "blanco-esencial",
+   "nórdica-actual",
+   "cromática-mediterráneo",
+   "cosmopolita",
+   "nuevo-clásico",
+   "texturas-naturales",
+   "sobriedad-atrevida"
+  ],
+  "heading": "Cocinas Roca",
+  "text": "<p>En <strong data-start=\"166\" data-end=\"176\">AFELSA</strong> encontrará la innovadora gama de <strong data-start=\"210\" data-end=\"226\">cocinas Roca</strong>, diseñadas para combinar funcionalidad, estilo y durabilidad en el corazón de su hogar. Con una amplia variedad de acabados, distribuciones y soluciones de almacenamiento, las <strong data-start=\"403\" data-end=\"419\">cocinas Roca</strong> se adaptan a cualquier espacio, ofreciendo interiores organizados, prácticos y elegantes. Fabricadas con materiales de primera calidad y un diseño cuidado en cada detalle, garantizan resistencia, confort y estética atemporal. En <strong data-start=\"649\" data-end=\"659\">AFELSA</strong>, distribuidor oficial de <strong data-start=\"685\" data-end=\"701\">cocinas Roca</strong>, le ayudamos a crear una cocina moderna, versátil y adaptada a su estilo de vida.</p>",
+  "title": "Cocinas ROCA – Afelsa"
+ }
+}

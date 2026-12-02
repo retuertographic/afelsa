@@ -1,0 +1,880 @@
+[
+ {
+  "slug": "ceramica-pavimentos-revestimientos",
+  "title": "Cerámica / Pavimentos y Revestimientos – Afelsa",
+  "heading": "Pavimentos",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Cemento",
+    "key": "cemento"
+   },
+   {
+    "label": "Madera",
+    "key": "madera"
+   },
+   {
+    "label": "Mármol",
+    "key": "mármol"
+   },
+   {
+    "label": "Metal",
+    "key": "metal"
+   },
+   {
+    "label": "Piedra",
+    "key": "piedra"
+   }
+  ],
+  "items": [
+   {
+    "name": "Bohars",
+    "image": "/sites/afelsa/up/2025/08/EEYB989BI8916_988_AMB_HERVAS_120X280_120x280_BOHARS_SAND_25X150_SZ5-scaled.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-bohars/"
+   },
+   {
+    "name": "Brest",
+    "image": "/sites/afelsa/up/2025/08/EEYB2823BI9114_101_AMB_BREST_TAN_25X150_ROADSTONE_SILVER_90X90_SZ5-scaled.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-brest/"
+   },
+   {
+    "name": "Castrovillari",
+    "image": "/sites/afelsa/up/2025/08/EEYB2887BI8762_277_AMB_CASTROVILLARI_PEARL_20MM_IMD.webp",
+    "keys": [
+     "cemento"
+    ],
+    "href": "/producto/coleccion-castrovillari/"
+   },
+   {
+    "name": "Clash",
+    "image": "/sites/afelsa/up/2025/08/01_CLASH-HONEY-30x90cm-scaled.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-clash/"
+   },
+   {
+    "name": "Concrete",
+    "image": "/sites/afelsa/up/2025/08/04_CONCRETE-GREY-60x120cm-scaled.webp",
+    "keys": [
+     "cemento"
+    ],
+    "href": "/producto/coleccion-concrete/"
+   },
+   {
+    "name": "Core",
+    "image": "/sites/afelsa/up/2025/08/03_CORE_Amb_03-scaled.webp",
+    "keys": [
+     "cemento"
+    ],
+    "href": "/producto/coleccion-core/"
+   },
+   {
+    "name": "Cosmopolita",
+    "image": "/sites/afelsa/up/2025/08/EEYB670BI8753_242_AMB_COSMOPOLITA_SILVER_90X90_IMD.webp",
+    "keys": [
+     "cemento"
+    ],
+    "href": "/producto/coleccion-cosmopolita/"
+   },
+   {
+    "name": "Dozza",
+    "image": "/sites/afelsa/up/2025/08/EEYB2808BI1862_71_AMB_DOZZA_75X150_IMD.webp",
+    "keys": [
+     "mármol"
+    ],
+    "href": "/producto/coleccion-dozza/"
+   },
+   {
+    "name": "Emporio",
+    "image": "/sites/afelsa/up/2025/08/EEYB2793BI1832_40_AMB_EMPORIO_CALACATTA_60X120_P_IMD.webp",
+    "keys": [
+     "mármol"
+    ],
+    "href": "/producto/coleccion-emporio/"
+   },
+   {
+    "name": "Fidenza",
+    "image": "/sites/afelsa/up/2025/08/EEYB2780BI1186_12_AMB_FIDENZA_SILVER_60X120_FIDENZA_GRAY_60X120_HELIX_FIDENZA_SILVER_SZ5-scaled.webp",
+    "keys": [
+     "piedra"
+    ],
+    "href": "/producto/coleccion-fidenza/"
+   },
+   {
+    "name": "Integra",
+    "image": "/sites/afelsa/up/2025/08/EEYB373BI8772_442_AMB_INTEGRA_PEARL_60X120_120X120_SZ5-scaled.webp",
+    "keys": [
+     "piedra"
+    ],
+    "href": "/producto/coleccion-integra/"
+   },
+   {
+    "name": "Iron",
+    "image": "/sites/afelsa/up/2025/08/QYMH317BI7195_IRON_1_G_AMBIENTE_IRON_SALON_PEARL_ANTRACITE_SZ8.webp",
+    "keys": [
+     "metal"
+    ],
+    "href": "/producto/coleccion-iron/"
+   },
+   {
+    "name": "Kliff",
+    "image": "/sites/afelsa/up/2025/08/QYMH979BI10452_KLIFF_09_AMBIENTE_KLIFF_SAND_30X90_SECTION_KLIFF_SAND_30X90_PAV_KLIFF_SZ8.webp",
+    "keys": [
+     "piedra"
+    ],
+    "href": "/producto/coleccion-kliff/"
+   },
+   {
+    "name": "Macael",
+    "image": "/sites/afelsa/up/2025/08/EEYB3354BI59492_1244_AMB_MACAEL_WHITE_120X120_MACAEL_WHITE_30X60_MOSAICO_MACAEL_WHIT_IMD.webp",
+    "keys": [
+     "mármol"
+    ],
+    "href": "/producto/coleccion-macael/"
+   },
+   {
+    "name": "Metal - CIFRE",
+    "image": "/sites/afelsa/up/2025/08/QYMH398BI7264_METAL_5_G_AMBIENTE_METAL_SILVER_30X60_PAV_METAL_SILVER_60X60_COCINA_SZ8.webp",
+    "keys": [
+     "metal"
+    ],
+    "href": "/producto/coleccion-metal-cifre/"
+   },
+   {
+    "name": "Metal - TAU",
+    "image": "/sites/afelsa/up/2025/08/EEYB246BI22221_288_AMB_BELCASTEL_SILVER_90X180_METAL_STEEL_60X120_QUABBELLA_WHITE_30_IMD.webp",
+    "keys": [
+     "metal"
+    ],
+    "href": "/producto/coleccion-metal-tau/"
+   },
+   {
+    "name": "Nexus",
+    "image": "/sites/afelsa/up/2025/08/QYMH482BI7330_NEXUS_10_G_AMBIENTE_NEXUS_DECOR_BANO_30X60_SZ8.webp",
+    "keys": [
+     "cemento"
+    ],
+    "href": "/producto/coleccion-nexus/"
+   },
+   {
+    "name": "Origin",
+    "image": "/sites/afelsa/up/2025/08/EEYB2894BI10252_302_AMB_MARQUINA_120X240_ORIGIN_TAN_22_5X180_SZ5-scaled.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-origin/"
+   },
+   {
+    "name": "Storm",
+    "image": "/sites/afelsa/up/2025/07/01_STORM-GREY-40x120cm-scaled.webp",
+    "keys": [
+     "piedra"
+    ],
+    "href": "/producto/coleccion-storm/"
+   },
+   {
+    "name": "Varenna",
+    "image": "/sites/afelsa/up/2025/08/EEYB2853BI9126_202_AMB_VARENNA_30X90_VARENNA_120X120_IMD.webp",
+    "keys": [
+     "mármol"
+    ],
+    "href": "/producto/coleccion-varenna/"
+   },
+   {
+    "name": "Vermont",
+    "image": "/sites/afelsa/up/2025/07/QYMH1034BI23269_VERMONT_07_AMBIENTE_VERMONT_OAK_30X120_DORMITORIO_GALANA_30X90_SZ8.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-vermont/"
+   },
+   {
+    "name": "Yukon",
+    "image": "/sites/afelsa/up/2025/08/QYMH1637BI22719_DIAMOND_24_AMBIENTE_DIAMOND_GOLD_MATE_120x260_PAV_YUKON_HONEY_20x120_SZ8.webp",
+    "keys": [
+     "madera"
+    ],
+    "href": "/producto/coleccion-yukon/"
+   }
+  ],
+  "text": "<p style=\"text-align: center;\">El <strong>pavimento y revestimiento porcelánico</strong> destaca por su alta resistencia, durabilidad, fácil mantenimiento y versatilidad estética, lo que lo convierte en la opción ideal tanto para espacios interiores como exteriores, ofreciendo un equilibrio perfecto entre funcionalidad, diseño y calidad a largo plazo. En <strong>AFELSA</strong>, contamos con una cuidada selección de <strong>porcelánicos</strong> que se adaptan a todo tipo de necesidades, con una amplia variedad de formatos, colores y acabados</p>"
+ },
+ {
+  "slug": "platos-de-ducha",
+  "title": "Platos de ducha – Afelsa",
+  "heading": "Platos de ducha",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Terran",
+    "key": "terran"
+   },
+   {
+    "label": "Pyros",
+    "key": "pyros"
+   },
+   {
+    "label": "Cratos",
+    "key": "cratos"
+   }
+  ],
+  "items": [
+   {
+    "name": "Terran",
+    "image": "/sites/afelsa/up/2025/08/ROCA_APA014B038401650_ROCA_DUTXA-5-OK_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "terran"
+    ],
+    "href": "/producto/coleccion-terran/"
+   },
+   {
+    "name": "Pyros",
+    "image": "/sites/afelsa/up/2025/08/Pyros-004_13869_02_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "pyros"
+    ],
+    "href": "/producto/coleccion-pyros/"
+   },
+   {
+    "name": "Cratos",
+    "image": "/sites/afelsa/up/2025/08/Cratos_004_10250_01_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "cratos"
+    ],
+    "href": "/producto/coleccion-cratos/"
+   }
+  ],
+  "text": "<p style=\"text-align: center;\">En <strong>AFELSA</strong> encontrará la mejor selección de <strong>platos de ducha Roca</strong>, diseñados con materiales de máxima calidad para ofrecer estética, seguridad y durabilidad. Disponemos de modelos en distintas formas, tamaños y acabados, adaptados a todo tipo de baños. Los <strong>platos de ducha Roca</strong> garantizan resistencia, fácil limpieza y un diseño moderno que aporta confort y estilo. Con <strong>AFELSA</strong>, transforme su baño con soluciones funcionales, elegantes y de confianza.</p>"
+ },
+ {
+  "slug": "griferia",
+  "title": "Grifería – Afelsa",
+  "heading": "Grifería",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Cala",
+    "key": "cala"
+   },
+   {
+    "label": "L20",
+    "key": "l20"
+   },
+   {
+    "label": "Naia",
+    "key": "naia"
+   },
+   {
+    "label": "Ona",
+    "key": "ona"
+   },
+   {
+    "label": "Targa",
+    "key": "targa"
+   }
+  ],
+  "items": [
+   {
+    "name": "Cala",
+    "image": "/sites/afelsa/up/2025/08/AP_Cala_Roca_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "cala"
+    ],
+    "href": "/producto/coleccion-cala/"
+   },
+   {
+    "name": "Naia",
+    "image": "/sites/afelsa/up/2025/08/004_06728_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "naia"
+    ],
+    "href": "/producto/coleccion-naia/"
+   },
+   {
+    "name": "L20",
+    "image": "/sites/afelsa/up/2025/08/004_12244_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "l20"
+    ],
+    "href": "/producto/coleccion-l20/"
+   },
+   {
+    "name": "Ona",
+    "image": "/sites/afelsa/up/2025/08/Ona_Roca_A5A3A9EC00_A327682000_DSF0254_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "ona"
+    ],
+    "href": "/producto/coleccion-ona/"
+   },
+   {
+    "name": "Targa",
+    "image": "/sites/afelsa/up/2025/08/ROCA_TARGA_A5A325FC00_FUJIFILM-3159_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "targa"
+    ],
+    "href": "/producto/coleccion-targa/"
+   }
+  ],
+  "text": "<p style=\"text-align: center;\">En <strong>AFELSA</strong> encontrará la mejor selección de <strong>grifería Roca</strong>, reconocida por su diseño, innovación y calidad. Disponemos de colecciones para baño y cocina en una amplia variedad de estilos y acabados, siempre fabricados con materiales de primera. La <strong>grifería Roca</strong> garantiza durabilidad, resistencia y un brillo impecable con el paso del tiempo. Con <strong>AFELSA</strong>, equipe su hogar con soluciones elegantes, funcionales y de confianza.</p>"
+ },
+ {
+  "slug": "sanitarios",
+  "title": "Sanitarios – Afelsa",
+  "heading": "Baños",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "ACCESS",
+    "key": "access"
+   },
+   {
+    "label": "BEYOND",
+    "key": "beyond"
+   },
+   {
+    "label": "CARMEN",
+    "key": "carmen"
+   },
+   {
+    "label": "DAMA",
+    "key": "dama"
+   },
+   {
+    "label": "DEBBA",
+    "key": "debba"
+   },
+   {
+    "label": "INSPIRA",
+    "key": "inspira"
+   },
+   {
+    "label": "MERIDIAN",
+    "key": "meridian"
+   },
+   {
+    "label": "ONA",
+    "key": "ona"
+   },
+   {
+    "label": "THE GAP",
+    "key": "the-gap"
+   },
+   {
+    "label": "TURA",
+    "key": "tura"
+   }
+  ],
+  "items": [
+   {
+    "name": "ACCESS",
+    "image": "/sites/afelsa/up/2025/09/ACCESS-2-scaled.webp",
+    "keys": [
+     "access"
+    ],
+    "href": "/producto/access/"
+   },
+   {
+    "name": "BEYOND",
+    "image": "/sites/afelsa/up/2025/09/BEYOND-12-scaled.webp",
+    "keys": [
+     "beyond"
+    ],
+    "href": "/producto/beyond/"
+   },
+   {
+    "name": "CARMEN",
+    "image": "/sites/afelsa/up/2025/09/CARMEN-4-scaled.webp",
+    "keys": [
+     "carmen"
+    ],
+    "href": "/producto/carmen/"
+   },
+   {
+    "name": "DAMA",
+    "image": "/sites/afelsa/up/2025/09/DAMA-2-scaled.webp",
+    "keys": [
+     "dama"
+    ],
+    "href": "/producto/dama/"
+   },
+   {
+    "name": "DEBBA Round",
+    "image": "/sites/afelsa/up/2025/09/004_09251_00_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "debba"
+    ],
+    "href": "/producto/debba-round/"
+   },
+   {
+    "name": "DEBBA Square",
+    "image": "/sites/afelsa/up/2025/09/Debba-3_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "debba"
+    ],
+    "href": "/producto/debba-square/"
+   },
+   {
+    "name": "THE GAP Round",
+    "image": "/sites/afelsa/up/2025/09/GAP-ROUND-6-scaled.webp",
+    "keys": [
+     "the-gap"
+    ],
+    "href": "/producto/gap-round/"
+   },
+   {
+    "name": "THE GAP Square",
+    "image": "/sites/afelsa/up/2025/09/GAP-SQUARE-4-scaled.webp",
+    "keys": [
+     "the-gap"
+    ],
+    "href": "/producto/gap-square/"
+   },
+   {
+    "name": "INSPIRA",
+    "image": "/sites/afelsa/up/2025/09/INSPIRA-2-scaled.webp",
+    "keys": [
+     "inspira"
+    ],
+    "href": "/producto/inspira/"
+   },
+   {
+    "name": "MERIDIAN",
+    "image": "/sites/afelsa/up/2025/09/MERIDIAN-19-scaled.webp",
+    "keys": [
+     "meridian"
+    ],
+    "href": "/producto/meridian/"
+   },
+   {
+    "name": "ONA",
+    "image": "/sites/afelsa/up/2025/09/ONA-8-scaled.webp",
+    "keys": [
+     "ona"
+    ],
+    "href": "/producto/ona/"
+   },
+   {
+    "name": "TURA",
+    "image": "/sites/afelsa/up/2025/09/TURA-4.webp",
+    "keys": [
+     "tura"
+    ],
+    "href": "/producto/tura/"
+   }
+  ],
+  "text": "<p>En <strong>AFELSA</strong> encontrarás todas las colecciones de sanitarios <strong>ROCA</strong>, una marca referente en diseño, calidad y durabilidad. Te ofrecemos asesoramiento para que elijas la opción que mejor encaje con tu estilo y las necesidades de tu espacio, con soluciones que combinan funcionalidad y estética para proyectos exigentes.</p>"
+ },
+ {
+  "slug": "muebles-de-bano",
+  "title": "Muebles de Baño – Afelsa",
+  "heading": "Muebles de baño",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Ona",
+    "key": "ona"
+   },
+   {
+    "label": "Tenue",
+    "key": "tenue"
+   },
+   {
+    "label": "Horizon",
+    "key": "horizon"
+   },
+   {
+    "label": "Optica",
+    "key": "optica"
+   }
+  ],
+  "items": [
+   {
+    "name": "Ona",
+    "image": "/sites/afelsa/up/2025/08/Ona_Roca_A851719511_A5A3A9ENB0_A817672C60_A812117000_Ri_S2.2_1725-_DSF8224_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-1-scaled.webp",
+    "keys": [
+     "ona"
+    ],
+    "href": "/producto/coleccion-ona-mueble/"
+   },
+   {
+    "name": "Tenue",
+    "image": "/sites/afelsa/up/2025/08/ROCA_TENUE_A851938531_A5A3A9ECN0_A812401000_A817037CN0_-A817031CN0_25180.tif_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "tenue"
+    ],
+    "href": "/producto/coleccion-tenue/"
+   },
+   {
+    "name": "Horizon",
+    "image": "/sites/afelsa/up/2025/08/ROCA_HORIZON_A851951553_A32727908B_A812401000_A5A3A9ECN0_A817031CN0_-FRONTAL_PICADA_NEGRE_TVM_01_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "horizon"
+    ],
+    "href": "/producto/coleccion-horizon/"
+   },
+   {
+    "name": "Optica",
+    "image": "/sites/afelsa/up/2025/08/ROCA_OPTICA_A857840551_A5A346ENB0_A327C1000_A817589C40_A817609C40_acoplada_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "optica"
+    ],
+    "href": "/producto/coleccion-optica/"
+   }
+  ],
+  "text": "<p style=\"text-align: center;\">En <strong>AFELSA</strong> encontrará la mejor selección de <strong>muebles de baño Roca</strong>, diseñados para aportar estilo, funcionalidad y resistencia a su hogar. Con una amplia variedad de modelos, acabados y tamaños, los <strong>muebles Roca</strong> se adaptan a cualquier espacio, ofreciendo soluciones prácticas y modernas. Fabricados con materiales de alta calidad, garantizan durabilidad, fácil limpieza y un diseño elegante. Con <strong>AFELSA</strong>, transforme su baño en un espacio único, cómodo y sofisticado.</p>"
+ },
+ {
+  "slug": "mamparas-roca",
+  "title": "Mamparas ROCA – Afelsa",
+  "heading": "Mamparas",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Naray",
+    "key": "naray"
+   },
+   {
+    "label": "Brisa",
+    "key": "brisa"
+   },
+   {
+    "label": "Line",
+    "key": "line"
+   }
+  ],
+  "items": [
+   {
+    "name": "Naray",
+    "image": "/sites/afelsa/up/2025/08/Roca_re_naray_AM2826407D0012NMN_AM2843207D0012NMN_l2_e_lf_1600_800_t_Ambient_Pictures_TF_Mob_solu_xxl_v2-scaled.webp",
+    "keys": [
+     "naray"
+    ],
+    "href": "/producto/modelo-naray/"
+   },
+   {
+    "name": "Brisa",
+    "image": "/sites/afelsa/up/2025/08/Roca_Brisa_AP90157832001650_AM34314012M_AM37308012M_A5A216EC00_A5B1D03C00_A817570C00_A816731001_13_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "brisa"
+    ],
+    "href": "/producto/modelo-brisa/"
+   },
+   {
+    "name": "Line",
+    "image": "/sites/afelsa/up/2025/08/Roca_Line_Roca_Line_AP9015782BC01640_A5B2250NB0_A5A066ENB0_A5B1B03NB0_DSF0517_t_Ambient_Pictures_TF_Mob_solu_xxl_v2.webp",
+    "keys": [
+     "line"
+    ],
+    "href": "/producto/modelo-line/"
+   }
+  ],
+  "text": "<p style=\"text-align: center;\">En <strong>AFELSA</strong> encontrará la mejor selección de <strong>mamparas de baño Roca</strong>, diseñadas para combinar estilo, funcionalidad y durabilidad. Con una amplia variedad de modelos, formatos y acabados, las <strong>mamparas Roca</strong> se adaptan a cualquier espacio de ducha, garantizando seguridad, fácil limpieza y un diseño moderno. Transforme su baño con soluciones elegantes y resistentes, pensadas para ofrecer confort y estilo con la calidad que distingue a <strong>Roca</strong> y la confianza de <strong>AFELSA</strong>.</p>"
+ },
+ {
+  "slug": "mamparas-duscholux",
+  "title": "Mamparas DUSCHOLUX – Afelsa",
+  "heading": "Mamparas",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "D2 Gravity",
+    "key": "d2-gravity"
+   },
+   {
+    "label": "D4 Pulsar",
+    "key": "d4-pulsar"
+   },
+   {
+    "label": "D5 Custom",
+    "key": "d5-custom"
+   }
+  ],
+  "items": [
+   {
+    "name": "D2 Gravity",
+    "image": "/sites/afelsa/up/2025/08/D2_GRAVITY_2F2P_FD_NEGRO.webp",
+    "keys": [
+     "d2-gravity"
+    ],
+    "href": "/producto/modelo-d2-gravity/"
+   },
+   {
+    "name": "D4 Pulsar",
+    "image": "/sites/afelsa/up/2025/08/POD-2000.webp",
+    "keys": [
+     "d4-pulsar"
+    ],
+    "href": "/producto/modelo-d4-pulsar/"
+   },
+   {
+    "name": "D5 Custom",
+    "image": "/sites/afelsa/up/2025/08/UAL-2000.webp",
+    "keys": [
+     "d5-custom"
+    ],
+    "href": "/producto/modelo-d5-custom/"
+   }
+  ],
+  "text": "<p>En <strong>AFELSA</strong> le ofrecemos la mejor selección de <strong>mamparas de baño Duscholux</strong>, una marca referente en diseño, innovación y calidad. Con más de 50 años de experiencia, <strong>Duscholux</strong> destaca por ofrecer soluciones personalizadas que combinan estética moderna, funcionalidad y máxima resistencia. Sus mamparas se adaptan a cualquier espacio, aportando seguridad, confort y un estilo elegante. En <strong>AFELSA</strong> ponemos a su alcance mamparas duraderas y exclusivas, pensadas para transformar su ducha en una experiencia única.</p>"
+ },
+ {
+  "slug": "cocinas-delta",
+  "title": "Cocinas DELTA – Afelsa",
+  "heading": "Cocinas Delta",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Clásica Vintage",
+    "key": "clásica-vintage"
+   },
+   {
+    "label": "Cocina de lujo",
+    "key": "cocina-de-lujo"
+   },
+   {
+    "label": "Equilibrio Contemporáneo",
+    "key": "equilibrio-contemporáneo"
+   },
+   {
+    "label": "Adaptada a tu estilo",
+    "key": "adaptada-a-tu-estilo"
+   },
+   {
+    "label": "Funcionalidad y armonía visual",
+    "key": "funcionalidad-y-armonía-visual"
+   },
+   {
+    "label": "Diseño con Fuerza Propia",
+    "key": "diseño-con-fuerza-propia"
+   },
+   {
+    "label": "Espacios conectados",
+    "key": "espacios-conectados"
+   },
+   {
+    "label": "Cocina Kala",
+    "key": "cocina-kala"
+   },
+   {
+    "label": "Cocina Dakota",
+    "key": "cocina-dakota"
+   },
+   {
+    "label": "Cocina Ártica",
+    "key": "cocina-ártica"
+   }
+  ],
+  "items": [
+   {
+    "name": "Adaptada a tu estilo",
+    "image": "/sites/afelsa/up/2025/09/Adaptada-a-tu-estilo-10.webp",
+    "keys": [
+     "adaptada-a-tu-estilo"
+    ],
+    "href": "/producto/adaptada-a-tu-estilo/"
+   },
+   {
+    "name": "Clásica Vintage",
+    "image": "/sites/afelsa/up/2025/08/Naturalmente-acogedora1.webp",
+    "keys": [
+     "clásica-vintage"
+    ],
+    "href": "/producto/clasica-vintage/"
+   },
+   {
+    "name": "Cocina Ártica",
+    "image": "/sites/afelsa/up/2025/09/Cocina-Artica.webp",
+    "keys": [
+     "cocina-ártica"
+    ],
+    "href": "/producto/cocina-artica/"
+   },
+   {
+    "name": "Cocina Kala",
+    "image": "/sites/afelsa/up/2025/09/Cocina-Kala.webp",
+    "keys": [
+     "cocina-kala"
+    ],
+    "href": "/producto/cocina-kala/"
+   },
+   {
+    "name": "Cocina de lujo",
+    "image": "/sites/afelsa/up/2025/09/Elegancia-que-revela-caracter-2.webp",
+    "keys": [
+     "cocina-de-lujo"
+    ],
+    "href": "/producto/cocina-lujo/"
+   },
+   {
+    "name": "Cocina Dakota",
+    "image": "/sites/afelsa/up/2025/09/Cocina-Dakota.webp",
+    "keys": [
+     "cocina-dakota"
+    ],
+    "href": "/producto/cocina-dakota/"
+   },
+   {
+    "name": "Diseño con Fuerza Propia",
+    "image": "/sites/afelsa/up/2025/09/Diseno-con-fuerza-propia.webp",
+    "keys": [
+     "diseño-con-fuerza-propia"
+    ],
+    "href": "/producto/fuerza-propia/"
+   },
+   {
+    "name": "Equilibrio Contemporáneo",
+    "image": "/sites/afelsa/up/2025/09/Equilibrio-Contemporaneo-10.webp",
+    "keys": [
+     "equilibrio-contemporáneo"
+    ],
+    "href": "/producto/equilibrio-contemporaneo/"
+   },
+   {
+    "name": "Espacios conectados",
+    "image": "/sites/afelsa/up/2025/09/Espacios-conectados.webp",
+    "keys": [
+     "espacios-conectados"
+    ],
+    "href": "/producto/espacios-conectados/"
+   },
+   {
+    "name": "Funcionalidad y armonía visual",
+    "image": "/sites/afelsa/up/2025/09/2025-09-05_12h46_18.webp",
+    "keys": [
+     "funcionalidad-y-armonía-visual"
+    ],
+    "href": "/producto/funcionalidad-armonia-visual/"
+   }
+  ],
+  "text": "<p>En <strong>AFELSA</strong> ponemos a su alcance la exclusiva gama de <strong>cocinas DELTA</strong>, diseñadas para transformar el hogar en un espacio donde estilo, calidad y funcionalidad se unen. Con más de 40 años de experiencia, <strong>DELTA</strong> ofrece cocinas modernas y elegantes, creadas con materiales resistentes y procesos de fabricación de última generación. Cada proyecto se adapta a las necesidades de cada cliente, con soluciones que optimizan cada rincón y detalles que marcan la diferencia. En <strong>AFELSA</strong>, distribuidor oficial de <strong>cocinas DELTA</strong>, encontrará propuestas que combinan innovación, diseño y durabilidad, garantizando un espacio único, cómodo y personalizado para disfrutar cada día en su hogar.</p>"
+ },
+ {
+  "slug": "cocinas-roca",
+  "title": "Cocinas ROCA – Afelsa",
+  "heading": "Cocinas Roca",
+  "filters": [
+   {
+    "label": "Todos",
+    "key": "*"
+   },
+   {
+    "label": "Blanco Esencial",
+    "key": "blanco-esencial"
+   },
+   {
+    "label": "Nórdica Actual",
+    "key": "nórdica-actual"
+   },
+   {
+    "label": "Cromática Mediteráneo",
+    "key": "cromática-mediteráneo"
+   },
+   {
+    "label": "Cosmopolita",
+    "key": "cosmopolita"
+   },
+   {
+    "label": "Nuevo Clásico",
+    "key": "nuevo-clásico"
+   },
+   {
+    "label": "Texturas Naturales",
+    "key": "texturas-naturales"
+   },
+   {
+    "label": "Sobriedad Atrevida",
+    "key": "sobriedad-atrevida"
+   }
+  ],
+  "items": [
+   {
+    "name": "Blanco Esencial",
+    "image": "/sites/afelsa/up/2025/08/Blanco_esencial_2_Roca_CocinasB-1.webp",
+    "keys": [
+     "blanco-esencial"
+    ],
+    "href": "/producto/blanco-esencial/"
+   },
+   {
+    "name": "Nórdica Actual",
+    "image": "/sites/afelsa/up/2025/08/nordica_actual_cocinas_1.webp",
+    "keys": [
+     "nórdica-actual"
+    ],
+    "href": "/producto/nordica-actual/"
+   },
+   {
+    "name": "Cromática Mediterráneo",
+    "image": "/sites/afelsa/up/2025/08/cromatica_mediterranea_cocinas_1.webp",
+    "keys": [
+     "cromática-mediterráneo"
+    ],
+    "href": "/producto/cromatica-mediterranea/"
+   },
+   {
+    "name": "Cosmopolita",
+    "image": "/sites/afelsa/up/2025/08/Cosmopolita_Roca_Cocinas_1_basicDistTop-1110.webp",
+    "keys": [
+     "cosmopolita"
+    ],
+    "href": "/producto/cosmopolita/"
+   },
+   {
+    "name": "Nuevo Clásico",
+    "image": "/sites/afelsa/up/2025/08/nuevo_clasico_cocinas_2.webp",
+    "keys": [
+     "nuevo-clásico"
+    ],
+    "href": "/producto/nuevo-clasico/"
+   },
+   {
+    "name": "Texturas Naturales",
+    "image": "/sites/afelsa/up/2025/08/texturas_naturales_cocinas_3.webp",
+    "keys": [
+     "texturas-naturales"
+    ],
+    "href": "/producto/texturas-naturales/"
+   },
+   {
+    "name": "Sobriedad Atrevida",
+    "image": "/sites/afelsa/up/2025/08/sobriedad_atrevida_cocinas_1.webp",
+    "keys": [
+     "sobriedad-atrevida"
+    ],
+    "href": "/producto/sobriedad-atrevida/"
+   }
+  ],
+  "text": "<p>En <strong>AFELSA</strong> encontrará la innovadora gama de <strong>cocinas Roca</strong>, diseñadas para combinar funcionalidad, estilo y durabilidad en el corazón de su hogar. Con una amplia variedad de acabados, distribuciones y soluciones de almacenamiento, las <strong>cocinas Roca</strong> se adaptan a cualquier espacio, ofreciendo interiores organizados, prácticos y elegantes. Fabricadas con materiales de primera calidad y un diseño cuidado en cada detalle, garantizan resistencia, confort y estética atemporal. En <strong>AFELSA</strong>, distribuidor oficial de <strong>cocinas Roca</strong>, le ayudamos a crear una cocina moderna, versátil y adaptada a su estilo de vida.</p>"
+ }
+]
