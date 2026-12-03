@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { stores } from "@/components/sites/afelsa/content";
+import { withBase } from "@/components/sites/afelsa/base";
 import { InnerShell } from "@/components/sites/afelsa/InnerShell";
 import { type FormField, RequestForm } from "@/components/sites/afelsa/RequestForm";
 
@@ -27,7 +28,7 @@ function Clock() {
 export default function ContactoPage() {
   return (
     <InnerShell className="af-request af-request--contacto">
-      <div className="af-banner" style={{ backgroundImage: "url(/sites/afelsa/up/2025/07/bano-hall-4-1240x350-1.webp)" }} />
+      <div className="af-banner" style={{ backgroundImage: `url(${withBase("/sites/afelsa/up/2025/07/bano-hall-4-1240x350-1.webp")})` }} />
       <h1 className="af-script-title">Buscamos hacer tus proyectos realidad</h1>
       <h2 className="af-request__subtitle">Contacta con nuestras tiendas en Canarias</h2>
       <div className="af-stores">

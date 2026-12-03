@@ -1,3 +1,4 @@
+import { withBase } from "./base";
 import Image from "next/image";
 import { Fragment } from "react";
 import { LOGO, gallery, legalLinks, posts, products } from "./data";
@@ -29,7 +30,7 @@ export function Intro() {
         />
       </div>
       <div className="af-intro__cta">
-        <a className="af-button" href={`/presupuesto/`}>
+        <a className="af-button" href={withBase("/presupuesto/")}>
           <ExternalLink className="af-button__icon" />
           <span>Pedir presupuesto</span>
         </a>

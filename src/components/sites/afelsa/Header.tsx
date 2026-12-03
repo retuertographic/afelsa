@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { withBase } from "./base";
 import { LOGO, navLinks, products, social } from "./data";
 import { CaretDown, CaretUp, Close, FacebookF, Instagram, MenuBar } from "./icons";
 
-const LOGO_COLOR = "/sites/afelsa/up/2025/07/logo-afelsa.webp";
+const LOGO_COLOR = withBase("/sites/afelsa/up/2025/07/logo-afelsa.webp");
 
 type HeaderProps = {
   /** "overlay" sits over the homepage hero (white text); "solid" is the inner-page bar (dark text). */
@@ -19,7 +20,7 @@ export function Header({ variant = "overlay" }: HeaderProps) {
 
   return (
     <header className={`af-header${variant === "solid" ? " af-header--solid" : ""}`}>
-      <a href={`/`} className="af-header__logo" aria-label="Afelsa – inicio">
+      <a href={withBase("/")} className="af-header__logo" aria-label="Afelsa – inicio">
         <Image src={variant === "solid" ? LOGO_COLOR : LOGO} alt="Afelsa baños y cocinas" width={300} height={103} priority />
       </a>
 

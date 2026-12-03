@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import { instagramPosts, social } from "./data";
+import { withBase } from "./base";
 import { Clone, Instagram, Play } from "./icons";
 
 export function InstagramFeed() {
@@ -23,7 +24,7 @@ export function InstagramFeed() {
     <section className="af-ig" aria-label="Instagram">
       <a className="af-ig__header" href={profile} target="_blank" rel="nofollow noopener noreferrer" title="@afelsacanarias">
         <span className="af-ig__avatar">
-          <Image src="/sites/afelsa/instagram/avatar.webp" alt="" width={80} height={80} />
+          <Image src={withBase("/sites/afelsa/instagram/avatar.webp")} alt="" width={80} height={80} />
           <span className="af-ig__avatar-hover">
             <Instagram />
           </span>
